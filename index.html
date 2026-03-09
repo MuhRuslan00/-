@@ -1,0 +1,327 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>IT_Project</title>
+
+    <!-- Reset -->
+    <link rel="stylesheet" href="./css/reset.css" />
+    <!-- Inter -->
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+    <link
+      rel="preload"
+      href="https://cdn.jsdelivr.net/npm/@fontsource/inter/files/inter-latin-400-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="https://cdn.jsdelivr.net/npm/@fontsource/inter/files/inter-latin-500-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="https://cdn.jsdelivr.net/npm/@fontsource/inter/files/inter-latin-600-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="https://cdn.jsdelivr.net/npm/@fontsource/inter/files/inter-latin-700-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/@fontsource/inter/400.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/@fontsource/inter/500.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/@fontsource/inter/600.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/@fontsource/inter/700.css"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body class="page">
+    <!-- Header: бренд и навигация -->
+    <header class="header" id="header">
+      <div class="container header__inner">
+        <a class="header__logo" href="#hero">
+          <img src="./img/logo_main/logo_ITproject 11.svg" alt="IT Project" />
+        </a>
+        <nav class="header__nav">
+          <a class="header__link" href="#about">О нас</a>
+          <a class="header__link" href="#features">Преимущества</a>
+          <a class="header__link" href="#form">Заявка</a>
+          <a class="header__link" href="#footer">Контакты</a>
+        </nav>
+        <button
+          class="header__burger"
+          aria-label="Открыть меню"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+          id="menu-toggle"
+        >
+          <span class="header__burger-line"></span>
+          <span class="header__burger-line"></span>
+          <span class="header__burger-line"></span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Mobile menu: якоря и оверлей -->
+    <nav class="mobile-menu" id="mobile-menu" aria-hidden="true">
+      <div class="mobile-menu__inner">
+        <a class="mobile-menu__link" href="#about">О нас</a>
+        <a class="mobile-menu__link" href="#features">Преимущества</a>
+        <a class="mobile-menu__link" href="#form">Заявка</a>
+        <a class="mobile-menu__link" href="#footer">Контакты</a>
+      </div>
+    </nav>
+    <div class="mobile-menu__overlay" aria-hidden="true"></div>
+
+    <main class="page__content">
+      <!-- Hero: оффер + ключевые преимущества -->
+      <section class="hero" id="hero">
+        <div class="container hero__inner">
+          <div class="hero__content">
+            <h1 class="hero__title">
+              <span class="hero__title-line">Инновационная платформа</span>
+              <span class="hero__title-line">для управления трафиком</span>
+            </h1>
+            <p class="hero__subtitle">
+              Единая экосистема для рекламодателей и вебмастеров с прозрачной
+              аналитикой.
+            </p>
+            <div class="hero__badges">
+              <span class="hero__badge hero__badge--primary"
+                >Выше конверсий</span
+              >
+              <span class="hero__badge">Лучше ROI</span>
+              <span class="hero__badge">Качественный трафик</span>
+            </div>
+            <a class="button button--primary hero__cta" href="#form"
+              >Начать работу</a
+            >
+          </div>
+          <div class="hero__media">
+            <img
+              class="hero__image"
+              src="./img/main_hero.svg"
+              alt="Платформа управления трафиком"
+            />
+          </div>
+        </div>
+      </section>
+
+      <!-- Partners: логотипы из массива -->
+      <section class="partners" aria-label="Партнеры">
+        <div class="container partners__inner">
+        </div>
+        <div class="partners__marquee">
+          <div class="partners__track" id="partners-track"></div>
+        </div>
+      </section>
+
+      <!-- About: для рекламодателей и вебмастеров -->
+      <section class="about" id="about">
+        <div class="container about__inner">
+          <article class="about__row">
+            <div class="about__media">
+              <img
+                class="about__image"
+                src="./img/img_about conten/рис_реклама.png"
+                alt="Для рекламодателей"
+              />
+            </div>
+            <div class="about__content">
+              <div class="about__heading">
+                <span class="about__icon" aria-hidden="true"></span>
+                <h2 class="about__title">Для рекламодателей</h2>
+              </div>
+              <p class="about__text">
+                Размещайте офферы на 100+ площадках. Управляйте кампаниями через
+                единую платформу и получайте качественный трафик с высоким CR.
+              </p>
+              <a class="button button--secondary" href="#form">Начать работу</a>
+            </div>
+          </article>
+
+          <article class="about__row about__row--reverse">
+            <div class="about__media">
+              <img
+                class="about__image"
+                src="./img/img_about conten/ракета.png"
+                alt="Для вебмастеров"
+              />
+            </div>
+            <div class="about__content">
+              <div class="about__heading">
+                <span class="about__icon" aria-hidden="true"></span>
+                <h2 class="about__title">Для вебмастеров</h2>
+              </div>
+              <p class="about__text">
+                Выбирайте офферы с лучшим рейтингом, подключайте источники
+                трафика и зарабатывайте на выполненных целевых действиях.
+              </p>
+              <a class="button button--secondary" href="#form">Начать работу</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Features: карточки преимуществ -->
+      <section class="features" id="features">
+        <div class="container features__inner">
+          <h2 class="features__title">Преимущества платформы</h2>
+          <div class="features__grid" id="features-grid"></div>
+        </div>
+      </section>
+
+      <!-- Lead form: сбор заявок -->
+      <section class="lead-form" id="form">
+        <div class="container lead-form__inner">
+          <div class="lead-form__header">
+            <h2 class="lead-form__title">
+              Оставьте заявку, чтобы получить инструкции и рекомендации под ваши
+              цели
+            </h2>
+            <p class="lead-form__subtitle">
+              Ответим в течение 24 часов и предложим оптимальный план.
+            </p>
+          </div>
+
+          <form class="lead-form__form" action="" method="post">
+            <div class="field">
+              <label class="field__label" for="name"
+                >ФИО / название компании*</label
+              >
+              <input
+                class="field__control"
+                type="text"
+                id="name"
+                name="name"
+                minlength="3"
+                maxlength="20"
+                pattern="[A-Za-zА-Яа-яЁё0-9\s\-.,'&quot;«»()&/]+"
+                required
+              />
+            </div>
+
+            <div class="field">
+              <label class="field__label" for="email">Email*</label>
+              <input
+                class="field__control"
+                type="email"
+                id="email"
+                name="email"
+                placeholder="@yandex.ru"
+                pattern="[A-Za-z0-9.!#$%&'*+/=?^_`{|}~-]+@(?:[A-Za-z0-9-]+\.)+[A-Za-z]{2,}"
+                required
+              />
+            </div>
+
+            <div class="field">
+              <label class="field__label" for="phone">Номер телефона</label>
+              <input
+                class="field__control"
+                type="tel"
+                id="phone"
+                name="phone"
+                placeholder="+7"
+              />
+            </div>
+
+            <div class="field">
+              <label class="field__label" for="direction"
+                >Выберите направление</label
+              >
+              <select
+                class="field__control field__control--select"
+                id="direction"
+                name="direction"
+                required
+              >
+                <option value="">Выберите направление</option>
+                <option value="advertiser">Я рекламодатель</option>
+                <option value="webmaster">Я вебмастер</option>
+                <option value="partner">Партнерство</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label class="field__label" for="message"
+                >Сообщение / вопрос</label
+              >
+              <textarea
+                class="field__control field__control--textarea"
+                id="message"
+                name="message"
+                placeholder="Введите сообщение / вопрос"
+              ></textarea>
+            </div>
+
+            <div class="checkbox">
+              <input
+                class="checkbox__input"
+                type="checkbox"
+                id="privacy"
+                name="privacy"
+                required
+              />
+              <label class="checkbox__label" for="privacy">
+                Согласен с политикой конфиденциальности*
+              </label>
+            </div>
+
+            <button
+              type="submit"
+              class="button button--primary lead-form__submit"
+            >
+              Отправить заявку
+            </button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer: контакты и правовая информация -->
+    <footer class="footer" id="footer">
+      <div class="container footer__inner">
+        <div class="footer__top">
+          <div class="footer__brand">
+            <img class="footer__logo" src="./img/logo_main/logo_ITproject 22.svg" alt="IT Project" />
+            <p class="footer__policy">Политика конфиденциальности</p>
+            <p class="footer__terms">Пользовательское соглашение</p>
+            <p class="footer__copy">© 2025 Айтипроект. Все права защищены.</p>
+          </div>
+          <div class="footer__col">
+            <h3 class="footer__title">Адрес</h3>
+            <p class="footer__text">115191, Москва</p>
+            <p class="footer__text">Муниципальный округ Даниловский</p>
+            <p class="footer__text">пер. Холодильный, д.2, кор. 194</p>
+          </div>
+        </div>
+        <div class="footer__bottom">
+          <span class="footer__line"></span>
+        </div>
+      </div>
+    </footer>
+
+    <script src="./script.js" defer></script>
+  </body>
+</html>
